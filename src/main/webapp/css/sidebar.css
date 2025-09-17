@@ -1,0 +1,36 @@
+@charset "UTF-8";
+
+
+.sidebar {
+    background-color: #1c1f23;
+    min-height: 100vh;
+    color: #ffffff;
+}
+
+
+.sidebar a.nav-link {
+    color: #adb5bd;
+}
+.sidebar a.nav-link:hover,
+.sidebar a.nav-link.active {
+    color: #ffffff;
+    background-color: #0d6efd;
+}
+
+
+.card {
+    background-color: #343a40;
+    color: #ffffff;
+    border: none;
+}
+.card .btn {
+    background-color: #0d6efd;
+    color: white;
+}
+.card .btn:hover {
+    background-color: #0b5ed7;
+}
+
+h2, h3, h4 {
+    color: #ffffff;
+}
